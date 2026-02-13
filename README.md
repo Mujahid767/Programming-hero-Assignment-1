@@ -1,0 +1,2 @@
+1.Interface specially used in oop stype works and when it is about defining a object .On the other hand when there need to use intersect,union or more combinations the type is used.
+2.The keyof keyword in TypeScript is used to extract all the keys (property names) of an object type as a union of string (or number) literal types. It helps ensure type safety when working with object properties dynamically.
